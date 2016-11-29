@@ -1,6 +1,6 @@
 For the geo-spatial component of the demo, the topic structure will look like:
 
-`GEO/<LAT>/<LON>/USER/<Username>`
+`GEO/<LAT>/<LON>/USER/<Unique_username>`
 
 Where:  
 LAT = `[_-]xx.xxxxxx`  
