@@ -2,16 +2,12 @@
 
 For the geo-spatial component of the demo, the topic structure will look like:
 
-`GEO/<LAT>/<LON>/USER/<Unique_username>`
+`topic/geo`
 
-Where:  
-LAT = `[_-]xx.xxxxxx`  
-LON = `[_-]yyy.yyyyyy`
-
-Note: "_" denotes positive, "-" denotes negative. Zero-pad the coordinates to ensure latitude has exactly 2 digits, longitude has exactly 3 digits.  Both must have exactly 6 digits after the decimal.
-
-e.g. lat = _23.193712 (23.2°N)  
-e.g. lon = -032.02310 (32°S)
+Where payload has at least 3 components:
+ - lat = latitude
+ - lng = longitude
+ - name = user's name
 
 
 # Custom topics
