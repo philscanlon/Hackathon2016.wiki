@@ -1,8 +1,8 @@
 For the geo-spatial component of the demo, the topic structure will look like:
 
-GEO/<LAT>/<LON>/USER/<Username>
+`GEO/<LAT>/<LON>/USER/<Username>`
 
-Where:
+Where:  
 LAT = `[_-]xx.xxxxxx`  
 LON = `[_-]yyy.yyyyyy`
 
