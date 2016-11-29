@@ -13,7 +13,7 @@ e.g. {"lat":"23.123456","lng":"118.123456","name":"Roberto"}
 
 # SdkPerf
 
-./sdkperf_c -cip=&lt;HOST&gt; -cu=&lt;USER&gt;@hackathon -cp=&lt;PASSWORD&gt; -ptl=topic/geo -pal=payload.txt -mn=1
+`./sdkperf_c -cip=&lt;HOST&gt; -cu=&lt;USER&gt;@hackathon -cp=&lt;PASSWORD&gt; -ptl=topic/geo -pal=payload.txt -mn=1`
 
 
 # Custom topics
